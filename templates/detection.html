@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Tajwid-Detections</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/style.css')}}">
+</head>
+<body class="body-detection">
+
+    <!-- Div utama pembungkus -->
+    <div class="container-detection">
+        <h1>Hasil Deteksi Gambar</h1>
+
+        <!-- Div pembungkus gambar ori -->
+        <div class="image-ori">
+            <h3>Gambar Asli</h3>
+            <img src="{{ url_for('static', filename= 'uploads/' + original_image) }}" alt="original image" width="640">
+        </div>
+
+        <!-- Div pembungkus gambar hasil deteksi -->
+        <div class="image-predict">
+            <h3>Gambar Hasil Deteksi</h3>
+            <img src="{{ url_for('static', filename=result_image) }}" alt="Pedicted Image" width="700">
+        </div>
+        
+        <!-- Div bagian kembali -->
+        <div class="button-container">
+            <a href="{{ url_for('index') }}" class="button-back">Kembali</a>
+            <!-- <a href="{{ url_for('static', filename='outputs/') }}" class="button-download" download>Download</a> -->
+        </div>
+    </div>
+</body>
+</html>

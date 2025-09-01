@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Tajwid-Detections</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/style.css') }}">
+</head>
+<body class="body-index">
+    <!-- Div utama pembungkusnya -->
+    <div class="container">
+        <h1>DETEKSI TAJWID PADA AL-QURAN</h1>
+
+        <!-- Div bagian formnya -->
+        <div class="container-upload">
+            <h2>Upload Gambar Al-Quran</h2>
+
+            <form action="/" method = "POST" enctype = "multipart/form-data">
+
+                <!-- Div bagian upload gambarnya -->
+                <div class="file-upload">
+                    <input type = "file" name = "file" accept = "image/*" required>
+                </div>
+
+                <button type = "submit">Upload</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

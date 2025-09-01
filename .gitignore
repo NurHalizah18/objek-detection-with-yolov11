@@ -1,0 +1,3 @@
+venv-tajwid/
+*.pyc
+__pycache__/
